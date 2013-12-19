@@ -1,4 +1,4 @@
-[Getting Started](# asd)
+[Getting Started](#-asd)
 
 Start by installing and running Visual Studio Express 2013 for Web or Visual Studio 2013.
 
