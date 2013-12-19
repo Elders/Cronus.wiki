@@ -1,4 +1,4 @@
-[Sample Application](./wiki#Sample-Application)
+[Sample Application](./wiki#Sample Application)
 Getting Started
 
 Start by installing and running Visual Studio Express 2013 for Web or Visual Studio 2013.
