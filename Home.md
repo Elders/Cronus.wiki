@@ -33,9 +33,10 @@ Your aggregates have to implement `IAggregateRoot` interface. There is a base cl
 # Classes and interfaces you need to know
 ## IAggregateRoot
 # Conventions and Rules
-## Every AggregateRoot must have:
-* private parameterless constructor 
-* corresponding `IAggregateRootState` class
-* corresponding `IAggregateRootId` class  
+## Each AggregateRoot:
+* has to implement the `IAggregateRoot` interface or `AggregateRoot<ST>` base class
+* has to have a private parameterless constructor 
+* has to have a corresponding `IAggregateRootState` class
+* has to have a corresponding `IAggregateRootId` class  
 
 #Sample Application
