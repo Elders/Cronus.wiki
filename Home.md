@@ -1,7 +1,7 @@
 [Sample Application](wiki#sample-application)
 # Introduction
 # Technical Overview
-<script src="https://gist.github.com/mynkow/7531899.js"></script>
+<script src="https://gist.github.com/mynkow/7531899.js?file=ProjectFile.xml"></script>
 # Commons
 ## Bounded Context
 ## Aggregates
