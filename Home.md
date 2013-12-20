@@ -35,4 +35,5 @@ Your aggregates have to implement `IAggregateRoot` interface. There is a base cl
 # Conventions and Rules
 ## AggregateRoot
 * private parameterless constructor 
+* something other
 #Sample Application
