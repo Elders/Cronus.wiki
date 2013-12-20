@@ -1,8 +1,7 @@
 [Sample Application](wiki#sample-application)
 # Introduction
 # Technical Overview
-<script src="http://gist-it.appspot.com/https://github.com/NMSD/Cronus/blob/master/src/NMSD.Cronus.Sample.IdentityAndAccess/Users/User.cs">
-</script>
+<script src="https://gist.github.com/mynkow/6914945.js"></script>
 # Commons
 ## Bounded Context
 ## Aggregates
@@ -15,11 +14,3 @@ Your aggregates have to implement this interface. There is a base class _Aggrega
 # Classes and interfaces you need to know
 ## IAggregateRoot
 #Sample Application
-<script type="text/javascript">
-    var GIST_IT_BASE="http://gist-it.appspot.com"
-</script>
-<script type="text/javascript" src="/assets/jquery.js"></script>
-<script type="text/javascript" src="/assets/bootstrap/js/bootstrap.js"></script>
-<script type="text/javascript" src="/assets/index.js"></script>
-<script type="text/javascript" src="/assets/prettify/prettify.js"></script>
-<script type="text/javascript">prettyPrint();</script>
