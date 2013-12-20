@@ -7,10 +7,6 @@
 ## Aggregates
 Your aggregates have to be split into two general pieces. The main piece is where the aggregate accepts commands and the second piece is where you store the result of the commands (the state).
 Your aggregates have to implement `IAggregateRoot` interface. There is a base class `AggregateRoot<ST>` which provides basic implementation. Here `<ST>` is the type of your [aggregate state class](wiki#iaggregaterootstate).
-
-
-
-
     public sealed class User : AggregateRoot<UserState>
     {
         User() { }
@@ -29,11 +25,6 @@ Your aggregates have to implement `IAggregateRoot` interface. There is a base cl
             Apply(@event);
         }
     }
-
-
-
-
-
 ## Commanding
 ## Eventing
 ## Ports
