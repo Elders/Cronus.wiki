@@ -15,3 +15,11 @@ Your aggregates have to implement this interface. There is a base class _Aggrega
 # Classes and interfaces you need to know
 ## IAggregateRoot
 #Sample Application
+<script type="text/javascript">
+    var GIST_IT_BASE="http://gist-it.appspot.com"
+</script>
+<script type="text/javascript" src="/assets/jquery.js"></script>
+<script type="text/javascript" src="/assets/bootstrap/js/bootstrap.js"></script>
+<script type="text/javascript" src="/assets/index.js"></script>
+<script type="text/javascript" src="/assets/prettify/prettify.js"></script>
+<script type="text/javascript">prettyPrint();</script>
