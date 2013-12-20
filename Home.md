@@ -1,7 +1,7 @@
 [Sample Application](wiki#sample-application)
 # Introduction
 # Technical Overview
-<script src="https://gist.github.com/mynkow/7531899.js?file=projectfile.xml" type="text/javascript"></script>
+<script src="http://gist-it.appspot.com/github/NMSD/Cronus/blob/master/src/NMSD.Cronus.Sample.IdentityAndAccess/Users/User.cs"></script>
 # Commons
 ## Bounded Context
 ## Aggregates
