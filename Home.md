@@ -33,7 +33,10 @@ Your aggregates have to implement `IAggregateRoot` interface. There is a base cl
 # Classes and interfaces you need to know
 ## IAggregateRoot
 # Conventions and Rules
-## Recommended way t
+## Recommended way to structure your solution
+* Define your bounded contexts
+* One project for AggregateRoots, AggregateRootStates and AggregateAppServices
+* One project for Events
 ## Each AggregateRoot:
 * has to implement the `IAggregateRoot` interface or the `AggregateRoot<ST>` base class
 * has to have a private parameterless constructor 
