@@ -32,4 +32,7 @@ Your aggregates have to implement `IAggregateRoot` interface. There is a base cl
 ## Projections
 # Classes and interfaces you need to know
 ## IAggregateRoot
+# Conventions and Rules
+## AggregateRoot
+* private parameterless constructor 
 #Sample Application
