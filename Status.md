@@ -1,5 +1,5 @@
 ## Quick navigation
 
-| Name            | State
-|---------------------|---------------------------------
+| Name| State
+|---|---
 | Project Status | Stable
