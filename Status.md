@@ -1,8 +1,9 @@
 ## Quick navigation
 
-| Project     | State     |
-|------------:|:----------|
-| Status      | Stable    |
-| Future      | Promising |
-| IsAbandoned | No        |
-|------------:|:----------|
+|Project         |State     |
+|---------------:|:---------|
+|Status          |Stable    |
+|Production ready|Yes       |
+|Future          |Promising |
+|Is abandoned    |No        |
+
