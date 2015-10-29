@@ -4,11 +4,10 @@
 |Production ready|Yes       |
 |Future          |Promising |
 |Is abandoned    |No        |
+|Last update     |2015 10 29|
 
 |Development     |State     |
 |---------------:|:---------|
-|Status          |Stable    |
-|Production ready|Yes       |
-|Future          |Promising |
-|Is abandoned    |No        |
+|Status          |Active    |
+|Last update     |2015 10 29|
 
